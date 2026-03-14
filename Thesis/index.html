@@ -20,7 +20,7 @@
   <section class="card">
     <h2>Upload Rice Leaf Image</h2>
     <label for="imageUpload" id="imageUploadLabel">Choose an image of a rice leaf</label>
-    <input type="file" id="imageUpload" accept="image/*" aria-labelledby="imageUploadLabel">
+    <input type="file" id="imageUpload" accept="image/*" aria-labelledby="imageUploadLabel" onchange="previewImage()">
     <button type="button" onclick="detectDisease()" id="detectBtn" disabled>Detect Disease</button>
     <div class="loading" id="loading">
       <div class="spinner"></div>
@@ -48,7 +48,12 @@
     </div>
   </section>
 
-  <
+  <section class="card full">
+    <h2>Backend Settings</h2>
+    <p>Optionally set a custom backend host (e.g. <code>http://192.168.1.10:5000</code>). Leave blank to use the same host as this page.</p>
+    <input type="text" id="apiHost" class="host-input" placeholder="http://<server-ip>:5000">
+    <button type="button" id="saveHost" aria-label="Save backend host settings">Save</button>
+  </section>
 
   
   <section class="card full">
