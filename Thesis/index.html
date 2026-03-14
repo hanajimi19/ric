@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rice leaf disease detection for RC 18 ALA. Upload a leaf image to get a prediction.">
+  <title>Rice Disease Detection - RC 18 "ALA"</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Rice Disease Detection System</h1>
+  <p>Deep Learning–Based Image Disease Detection for Rice Variety RC 18 “ALA”</p>
+</header>
+
+<main class="container">
+
+  
+  <section class="card">
+    <h2>Upload Rice Leaf Image</h2>
+    <label for="imageUpload" id="imageUploadLabel">Choose an image of a rice leaf</label>
+    <input type="file" id="imageUpload" accept="image/*" aria-labelledby="imageUploadLabel">
+    <button type="button" onclick="detectDisease()" id="detectBtn" disabled>Detect Disease</button>
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Analyzing image...</p>
+    </div>
+  </section>
+
+  
+  <section class="card">
+    <h2>Image Preview</h2>
+    <div class="image-box" id="imageBox">
+      <img id="previewImage" alt="Uploaded rice leaf image" />
+      <p id="previewText">No image uploaded yet</p>
+    </div>
+  </section>
+
+  
+  <section class="card">
+    <h2>Detection Result</h2>
+    <div class="result" id="result" aria-live="polite">
+      <p><strong>Disease:</strong> <span id="disease">—</span></p>
+      <p><strong>Confidence:</strong> <span id="confidence">—</span></p>
+      <p><strong>Recommendation:</strong></p>
+      <p id="recommendation">—</p>
+    </div>
+  </section>
+
+  <
+
+  
+  <section class="card full">
+    <h2>System Overview</h2>
+    <p>
+      This web-based system applies deep learning techniques for automatic
+      detection of rice leaf diseases affecting RC 18 “ALA”. The system
+      assists farmers in early diagnosis and proper crop management.
+    </p>
+  </section>
+
+  
+</main>
+
+<footer>
+  <p>© 2026 | Rice Disease Detection System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+           
+    
+
