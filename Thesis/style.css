@@ -85,7 +85,22 @@ body {
     transform: translateY(0);
   }
 
-  input[type="file"] {
+  .host-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    vertical-align: middle;
+  }
+
+  #saveHost {
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+
+
     display: block;
     margin: 20px 0;
     padding: 12px;
